@@ -1,11 +1,102 @@
+/* Shared styles for About Me and My Work */
 body {
-  
+  margin: 0;
+  background-color: #eef4f8;
+  color: #243746;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1, h2 {
+  color: #213e55;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+a {
+  color: #175487;
+}
+
+a:hover {
+  color: #9c542e;
+}
+
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid #175487;
+  outline-offset: 3px;
+}
+
+img, iframe {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+details {
+  margin: 16px 0;
 }
 
 .my-work {
-  
+  margin-top: 28px;
 }
 
 .work-card {
-  
+  background-color: #ffffff;
+  border: 1px solid #d2dfe8;
+  border-radius: 4px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+
+.work-card h2 {
+  margin-top: 0;
+}
+
+.work-card iframe {
+  display: block;
+  width: 100%;
+  border: 1px solid #d2dfe8;
+}
+
+.art-embed {
+  max-width: 650px;
+  height: 460px;
+}
+
+.song-embed {
+  height: 400px;
+}
+
+.chart {
+  margin-top: 25px;
+}
+
+.chart img {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  background-color: #ffffff;
+}
+
+.chart p {
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 16px;
+  }
+  .art-embed, .song-embed {
+    height: 350px;
+  }
 }
